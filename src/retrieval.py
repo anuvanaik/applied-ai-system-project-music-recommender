@@ -8,14 +8,22 @@ Generation: send the query + context to Gemini, which answers grounded only
 in the retrieved songs.
 """
 
+import logging
 import os
 from typing import Dict, List
 
+from dotenv import load_dotenv
 from google import genai
 
 from src.recommender import load_songs
 
+load_dotenv()
+
+logger = logging.getLogger(__name__)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+
 MODEL = "gemini-flash-latest"
+MAX_QUERY_LENGTH = 300
 
 
 def retrieve(query: str, songs: List[Dict], k: int = 5) -> List[Dict]:
@@ -55,27 +63,51 @@ def build_context(songs: List[Dict]) -> str:
 def answer_query(query: str, songs: List[Dict], k: int = 5) -> str:
     """Runs the full RAG pipeline: retrieve relevant songs, then ask Gemini
     to answer the query grounded in that context."""
+    query = query.strip()
+
+    if not query:
+        logger.warning("Rejected empty query")
+        return "Please enter a question or describe what kind of song you want."
+
+    if len(query) > MAX_QUERY_LENGTH:
+        logger.warning("Rejected query exceeding %d chars", MAX_QUERY_LENGTH)
+        return f"Query is too long (max {MAX_QUERY_LENGTH} characters). Please shorten it."
+
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        logger.error("GEMINI_API_KEY is not set")
+        return "Server misconfiguration: GEMINI_API_KEY is not set."
+
+    logger.info("Query received: %r", query)
+
     retrieved = retrieve(query, songs, k=k)
+    logger.info("Retrieved %d matching song(s)", len(retrieved))
 
     if not retrieved:
         context = "No matching songs were found in the catalog."
     else:
         context = build_context(retrieved)
 
-    client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=(
-            "You are a music recommendation assistant. Answer the user's "
-            "question using only the songs listed in the provided catalog "
-            "excerpt. If the excerpt doesn't contain a good match, say so "
-            "instead of inventing songs.\n\n"
-            f"Catalog excerpt:\n{context}\n\n"
-            f"Question: {query}"
-        ),
-    )
+    try:
+        client = genai.Client(api_key=api_key)
+        response = client.models.generate_content(
+            model=MODEL,
+            contents=(
+                "You are a music recommendation assistant. Answer the user's "
+                "question using only the songs listed in the provided catalog "
+                "excerpt. If the excerpt doesn't contain a good match, say so "
+                "instead of inventing songs.\n\n"
+                f"Catalog excerpt:\n{context}\n\n"
+                f"Question: {query}"
+            ),
+        )
+    except Exception:
+        logger.exception("Gemini API call failed")
+        return "Sorry, something went wrong while generating a recommendation. Please try again."
 
-    return response.text or ""
+    answer = response.text or ""
+    logger.info("Response generated (%d chars)", len(answer))
+    return answer
 
 
 if __name__ == "__main__":

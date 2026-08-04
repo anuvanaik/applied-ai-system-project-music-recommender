@@ -1,0 +1,38 @@
+%% System diagram: Music Recommender + RAG pipeline
+%% Reflects the actual components in src/recommender.py, src/retrieval.py, src/main.py
+
+flowchart LR
+    User(["User<br/>free-text query"])
+    Profile(["User<br/>profile: genre/mood/energy"])
+    CSV[("data/songs.csv")]
+
+    subgraph RAG["RAG pipeline (src/retrieval.py)"]
+        direction LR
+        Guard{"Guardrails<br/>empty? too long?<br/>API key set?"}
+        Retrieve["retrieve()<br/>keyword-match scorer"]
+        Context["build_context()<br/>format top-k excerpt"]
+        Gemini["Gemini API<br/>generate_content()"]
+    end
+
+    Score["recommend_songs()<br/>genre/mood/energy scorer<br/>(src/recommender.py)"]
+
+    Console(["Console output<br/>src/main.py"])
+    Human(["Human reviews answer<br/>(manual check —<br/>no automated evaluator in repo)"])
+    ErrMsg["Guarded / error message<br/>(no Gemini call made)"]
+
+    User -- "submits query" --> Guard
+    Guard -- "reject" --> ErrMsg
+    Guard -- "pass" --> Retrieve
+    CSV -- "song rows" --> Retrieve
+    Retrieve -- "top-k matching songs" --> Context
+    Context -- "context + question" --> Gemini
+    Gemini -. "exception on failure" .-> ErrMsg
+    Gemini -- "generated answer" --> Console
+    ErrMsg --> Console
+
+    Profile -- "genre/mood/energy target" --> Score
+    CSV -- "song rows" --> Score
+    Score -- "ranked list + explanation" --> Console
+
+    Console -- "reads output" --> Human
+    Human -. "refines / re-asks" .-> User
