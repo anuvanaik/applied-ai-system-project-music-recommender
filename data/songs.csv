@@ -1,0 +1,101 @@
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
+1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18
+2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71
+3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10
+4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86
+5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05
+6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92
+7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89
+8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
+9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
+10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+11,Golden Hour Reverie,Wildflower Static,folk,nostalgic,0.45,96,0.62,0.48,0.68
+12,Concrete Kingdom,MC Solstice,hip-hop,energetic,0.80,95,0.68,0.85,0.08
+13,Velvet Ember,Nadia Cross,r&b,romantic,0.50,88,0.70,0.66,0.40
+14,Iron Cathedral,Grimvane,metal,angry,0.95,160,0.30,0.52,0.03
+15,Sunset Sonata,Elias Marrow,classical,peaceful,0.30,66,0.55,0.20,0.95
+16,Island Ember,Solara Tide,reggae,carefree,0.55,84,0.75,0.70,0.45
+17,Neon Temple,K-Wave Collective,k-pop,triumphant,0.88,128,0.80,0.90,0.10
+18,Dust Bowl Letters,Rusty Horizon,country,wistful,0.42,100,0.58,0.55,0.60
+19,Paper Boats,Wildflower Static,folk,nostalgic,0.38,92,0.60,0.45,0.72
+20,Adrenaline Sprint,Max Pulse,pop,energetic,0.90,140,0.75,0.86,0.06
+21,Blue Static Nights,Neon Echo,synthwave,moody,0.62,100,0.44,0.68,0.28
+22,Quiet Harbor,Elias Marrow,classical,peaceful,0.22,58,0.50,0.15,0.97
+23,Firelight Waltz,Nadia Cross,r&b,romantic,0.48,84,0.68,0.60,0.42
+24,Broken Amps,Grimvane,metal,angry,0.97,168,0.25,0.48,0.02
+25,Sugar Rush,K-Wave Collective,k-pop,happy,0.85,126,0.83,0.88,0.12
+26,Backroad Ballad,Rusty Horizon,country,wistful,0.40,98,0.56,0.52,0.62
+27,Tidepool Drift,Solara Tide,reggae,carefree,0.52,80,0.72,0.68,0.48
+28,Concrete Bloom,MC Solstice,hip-hop,confident,0.78,92,0.66,0.84,0.10
+29,Cardigan Weather,Paper Lanterns,lofi,chill,0.32,70,0.58,0.55,0.84
+30,Neon Alley,Voltline,rock,intense,0.89,148,0.46,0.64,0.12
+31,Study Hall Static,LoRoom,lofi,focused,0.36,76,0.57,0.58,0.80
+32,Skyline Sprint,Indigo Parade,indie pop,happy,0.74,120,0.79,0.80,0.32
+33,Whispering Pines,Wildflower Static,folk,peaceful,0.25,64,0.58,0.30,0.90
+34,Iron Fist Anthem,Grimvane,metal,triumphant,0.92,155,0.55,0.60,0.05
+35,Late Night Confession,Nadia Cross,r&b,melancholy,0.35,72,0.40,0.50,0.55
+36,Bassline Riot,MC Solstice,hip-hop,energetic,0.86,98,0.70,0.90,0.06
+37,Golden Fields,Rusty Horizon,country,happy,0.55,105,0.72,0.62,0.55
+38,Aurora Drift,Orbit Bloom,ambient,peaceful,0.20,55,0.55,0.30,0.95
+39,Karaoke Heartbreak,K-Wave Collective,k-pop,sad,0.45,90,0.35,0.60,0.30
+40,Sunday Morning Jazz,Slow Stereo,jazz,relaxed,0.30,84,0.68,0.50,0.90
+41,Reckless Youth,Voltline,rock,energetic,0.94,158,0.60,0.70,0.08
+42,Velvet Curtain,Nadia Cross,r&b,sensual,0.44,80,0.62,0.58,0.48
+43,Highway Mirage,Rusty Horizon,country,nostalgic,0.48,102,0.60,0.54,0.58
+44,Solar Flare,Max Pulse,pop,triumphant,0.87,124,0.82,0.85,0.10
+45,Ocean Static,Orbit Bloom,ambient,chill,0.24,58,0.58,0.35,0.93
+46,Fever Dream Pop,Neon Echo,synthwave,energetic,0.80,116,0.66,0.80,0.15
+47,Bookstore Afternoon,Paper Lanterns,lofi,relaxed,0.30,68,0.60,0.50,0.88
+48,Marble Halls,Elias Marrow,classical,melancholy,0.28,60,0.35,0.18,0.96
+49,Crownless King,Grimvane,metal,angry,0.98,170,0.28,0.50,0.02
+50,Island Breeze,Solara Tide,reggae,happy,0.58,86,0.78,0.72,0.42
+51,Neon Prophecy,K-Wave Collective,k-pop,triumphant,0.90,130,0.85,0.92,0.08
+52,Corner Store Groove,MC Solstice,hip-hop,confident,0.75,90,0.65,0.82,0.12
+53,Cabin in the Pines,Wildflower Static,folk,peaceful,0.28,62,0.55,0.28,0.92
+54,Midnight Confession,Nadia Cross,r&b,romantic,0.46,82,0.66,0.60,0.44
+55,Static Heartbeat,Voltline,rock,moody,0.70,120,0.40,0.55,0.20
+56,Dust and Diesel,Rusty Horizon,country,wistful,0.44,98,0.55,0.50,0.60
+57,Focus Chamber,LoRoom,lofi,focused,0.38,74,0.58,0.55,0.82
+58,Firework Season,Indigo Parade,indie pop,happy,0.79,122,0.83,0.84,0.28
+59,Hollow Moon,Orbit Bloom,ambient,melancholy,0.22,56,0.40,0.25,0.94
+60,Rainy Window Jazz,Slow Stereo,jazz,melancholy,0.32,80,0.42,0.48,0.90
+61,Track Star,Max Pulse,pop,energetic,0.91,136,0.80,0.87,0.05
+62,Broken Halo,Grimvane,metal,sad,0.60,110,0.25,0.40,0.15
+63,Sequin Sky,K-Wave Collective,k-pop,happy,0.83,124,0.81,0.86,0.14
+64,Warm Static,Neon Echo,synthwave,chill,0.55,96,0.60,0.65,0.35
+65,Front Porch Blues,Rusty Horizon,country,melancholy,0.35,88,0.38,0.45,0.65
+66,Paper Airplanes,Wildflower Static,folk,carefree,0.42,94,0.68,0.55,0.70
+67,Sunlit Reverie,Elias Marrow,classical,peaceful,0.24,60,0.52,0.16,0.97
+68,City Pulse,MC Solstice,hip-hop,energetic,0.84,96,0.70,0.88,0.08
+69,Slow Burn,Nadia Cross,r&b,sensual,0.40,76,0.60,0.55,0.50
+70,Grayscale Morning,Paper Lanterns,lofi,melancholy,0.28,66,0.42,0.48,0.85
+71,Riot Gear,Voltline,rock,angry,0.93,162,0.35,0.58,0.10
+72,Tropical Static,Solara Tide,reggae,carefree,0.54,82,0.74,0.70,0.44
+73,Glass Cathedral,Grimvane,metal,triumphant,0.90,150,0.50,0.58,0.06
+74,Study Break Sunset,LoRoom,lofi,chill,0.34,72,0.60,0.56,0.80
+75,Runway Lights,K-Wave Collective,k-pop,confident,0.86,128,0.80,0.90,0.10
+76,Rusty Gate Blues,Rusty Horizon,country,sad,0.30,84,0.30,0.42,0.68
+77,Neon Sermon,Neon Echo,synthwave,moody,0.68,104,0.46,0.66,0.30
+78,Quiet Orbit,Orbit Bloom,ambient,relaxed,0.26,58,0.60,0.32,0.92
+79,Barefoot Summer,Indigo Parade,indie pop,carefree,0.72,118,0.80,0.78,0.34
+80,Ivory Keys at Dusk,Elias Marrow,classical,romantic,0.32,64,0.58,0.20,0.96
+81,Trap Cathedral,MC Solstice,hip-hop,triumphant,0.88,100,0.75,0.90,0.06
+82,Velvet Static,Nadia Cross,r&b,moody,0.42,78,0.48,0.56,0.46
+83,Wildfire Anthem,Voltline,rock,energetic,0.92,150,0.62,0.68,0.10
+84,Coastal Drift,Solara Tide,reggae,relaxed,0.46,78,0.70,0.62,0.55
+85,Harvest Moon Ballad,Wildflower Static,folk,nostalgic,0.40,90,0.62,0.46,0.75
+86,Chrome Heart,Neon Echo,synthwave,triumphant,0.82,120,0.78,0.82,0.16
+87,Dorm Room Static,LoRoom,lofi,focused,0.34,74,0.55,0.54,0.82
+88,Idol Dreams,K-Wave Collective,k-pop,happy,0.87,130,0.85,0.90,0.08
+89,Screaming Silence,Grimvane,metal,sad,0.55,108,0.22,0.38,0.18
+90,Cotton Field Sunrise,Rusty Horizon,country,peaceful,0.30,80,0.60,0.40,0.75
+91,Smoke and Velvet,Nadia Cross,r&b,sensual,0.38,74,0.58,0.52,0.52
+92,Coastal Highway,Max Pulse,pop,carefree,0.78,122,0.80,0.82,0.20
+93,Static Meadow,Paper Lanterns,lofi,peaceful,0.26,64,0.55,0.42,0.90
+94,Rebel Yell Redux,Voltline,rock,angry,0.95,165,0.32,0.60,0.08
+95,Moth to Flame,Indigo Parade,indie pop,melancholy,0.48,96,0.45,0.60,0.45
+96,Nebula Lullaby,Orbit Bloom,ambient,peaceful,0.18,52,0.50,0.25,0.97
+97,Second Line Sway,Slow Stereo,jazz,happy,0.50,100,0.75,0.68,0.75
+98,Glitter Bomb,K-Wave Collective,k-pop,triumphant,0.89,132,0.86,0.92,0.06
+99,Ashes to Anthems,Grimvane,metal,triumphant,0.94,158,0.52,0.56,0.04
+100,Last Light on the Porch,Rusty Horizon,country,peaceful,0.28,70,0.55,0.38,0.80
